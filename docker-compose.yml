@@ -1,6 +1,6 @@
 services:
   minecraft:
-    container-name: minecraft
+    container_name: minecraft
     image: itzg/minecraft-server:latest
     ports:
       - "25565:25565"
