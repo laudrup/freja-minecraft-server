@@ -1,5 +1,6 @@
 services:
-  mc:
+  minecraft:
+    container-name: minecraft
     image: itzg/minecraft-server:latest
     pull_policy: daily
     tty: true
