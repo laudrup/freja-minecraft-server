@@ -8,9 +8,6 @@ services:
       EULA: "TRUE"
       SERVER_NAME: "Frejas Minecraft Server"
       MOTD: "Velkommen til Frejas Minecraft server"
-      SPAWN_MONSTERS: false
-      CUSTOM_SERVER_PROPERTIES: |
-        dodaylightcycle=false
+      SPAWN_MONSTERS: "false"
     volumes:
-      # attach the relative directory 'data' to the container's /data path
       - ./data:/data
